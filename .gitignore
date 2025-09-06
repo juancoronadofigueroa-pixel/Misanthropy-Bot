@@ -1,0 +1,5 @@
+node_modules/ 
+misanthropy-env/ 
+*.log 
+.env 
+config.json
